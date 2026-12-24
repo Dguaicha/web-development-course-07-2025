@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SALUDO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    <h1 class="badge text-bg-warning">
+       PRODUCTO
+    </h1>
+    <form action="/procesar_rectangulo" method="post">
+        <label for="lado">Lado</label>
+        <input id="lado" name="lado" type="number" value="0">
+        <br>
+
+        <label for="alto">Alto</label>
+        <input id="alto" name="alto" type="number" value="0">
+        <br>
+
+        <!--
+        <label for="perimetro">Perímetro</label>
+        <input id="perimetro" name="perimetro" type="text" value="0.0" readonly>
+        <br>
+
+        <label for="area">Área</label>
+        <input id="area" name="area" type="text" value="0.0" readonly>
+        <br>
+        -->
+        
+        <button type="submit"> PROCESAR </button>
+    </form>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

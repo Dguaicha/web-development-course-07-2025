@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SALUDO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    
+
+    <h1 class="badge text-bg-warning">
+       PRODUCTO
+    </h1>
+
+    <form action="/nuevo_rectangulo" method="post">
+
+        <div class="mb-3">
+            <label for="lado" class="form-label">Lado</label>
+            <input id="lado" name="lado" type="number" step="any" min="0" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="alto" class="form-label">Alto</label>
+            <input id="alto" name="alto" type="number" step="any" min="0" class="form-control" required>
+        </div>
+
+        <button type="submit" class="btn btn-success">Calcular e Ingresar</button>
+
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</body>
+</html>

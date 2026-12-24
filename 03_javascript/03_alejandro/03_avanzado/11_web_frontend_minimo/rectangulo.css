@@ -1,0 +1,102 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #4f8cff;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+main {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  padding: 32px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+input[type="number"], input[type="text"] {
+  padding: 8px;
+  border: 1px solid #b0c4de;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #f7fbff;
+  transition: border 0.2s;
+}
+input[type="number"]:focus, input[type="text"]:focus {
+  border: 1.5px solid #4f8cff;
+  outline: none;
+}
+
+.boton_estilo1 {
+  background: linear-gradient(90deg, #4f8cff 0%, #38e6b0 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s;
+}
+.boton_estilo1:hover {
+  background: linear-gradient(90deg, #38e6b0 0%, #4f8cff 100%);
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+#tabla_rectangulos {
+  margin-top: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  background: #f7fbff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e0eafc;
+}
+tr:first-child {
+  background: #e0eafc;
+  font-weight: bold;
+}
+tr:last-child td {
+  border-bottom: none;
+}
+
+footer {
+  text-align: center;
+  padding: 16px 0;
+  background: #f7fbff;
+  color: #4f8cff;
+  font-size: 1rem;
+  margin-top: 40px;
+  border-top: 1px solid #e0eafc;
+}

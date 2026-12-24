@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SALUDO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    
+
+    <h1 class="badge text-bg-warning">
+        PRODUCTOS
+    </h1>
+
+    <br>
+
+    <a class="btn btn-success" href="/form_producto">
+        NUEVO PRODUCTO
+    </a>
+
+    <br>
+
+    <table class="table table-info table-striped">
+        <tr>            
+            <td>ID</td>
+            <td>PRODUCTO</td>
+            <td>CANTIDAD</td>
+            <td>PRECIO</td>
+            <td>TOTAL</td>
+            <td>EMPLEADO</td>
+            <td>NOMINA</td>
+        </tr>
+        {% for productox in productos %}
+        <tr>
+            <td>
+                <a class="btn btn-success" href="/producto/{{ productox.id }}">
+                    {{ productox.id }}
+                </a>
+                <a class="btn btn-danger" href="/form_eliminar_producto/{{ productox.id }}">
+                    ELI
+                </a> 
+                <a class="btn btn-info" href="/form_actualizar_producto/{{ productox.id }}">
+                    ACT
+                </a>               
+            </td>
+            <td>{{ productox.producto }}</td>
+            <td>{{ productox.cantidad }}</td>
+            <td>{{ productox.precio }}</td>
+            <td>{{ productox.total }}</td>
+            <td>{{ productox.empleado }}</td>
+            <td>{{ productox.nomina }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</body>
+</html>
